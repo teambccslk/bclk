@@ -1,3 +1,6 @@
 /README.md  /  301
 /.htaccess / 301
-/events /#events
+/events /#events 301
+/.gitignore / 301
+/.gitattributes / 301
+/.git / 301
