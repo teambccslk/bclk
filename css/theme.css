@@ -5327,7 +5327,7 @@ body.dropdowns--hover .nav-sidebar-column .dropdown:hover > .dropdown__container
 .nav-sidebar-column-toggle.toggled-class i:before {
   content: '\e80b';
 }
-@media all and (max-width: 990px) {
+@media all and (max-width: 1440px) {
   .nav-sidebar-column {
     transition: all .3s ease;
     left: -20.42857143em;
@@ -5358,7 +5358,7 @@ body.dropdowns--hover .nav-sidebar-column .dropdown:hover > .dropdown__container
   border-radius: 0 0 0 6px;
   box-shadow: -2px 1px 4px rgba(0, 0, 0, 0.1);
 }
-@media all and (max-width: 990px) {
+@media all and (max-width: 1440px) {
   .nav-container.nav-container--right .nav-sidebar-column {
     right: -20.42857143em;
     left: auto;
