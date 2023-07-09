@@ -5327,7 +5327,7 @@ body.dropdowns--hover .nav-sidebar-column .dropdown:hover > .dropdown__container
 .nav-sidebar-column-toggle.toggled-class i:before {
   content: '\e80b';
 }
-@media all and (max-width: 1440px) {
+
   .nav-sidebar-column {
     transition: all .3s ease;
     left: -20.42857143em;
@@ -5344,7 +5344,7 @@ body.dropdowns--hover .nav-sidebar-column .dropdown:hover > .dropdown__container
     width: 100%;
     float: none;
   }
-}
+
 .nav-container.nav-container--right .nav-sidebar-column {
   right: 0;
   left: auto;
