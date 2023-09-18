@@ -29,7 +29,10 @@
     width: 100%;
     position: fixed;
     z-index: 100;
+    transition: opacity 0.5s ease; /* Add a transition for the opacity property */
+    opacity: 1; /* Start with full opacity */
 }
+
 
 /*
 Change the event container width here
