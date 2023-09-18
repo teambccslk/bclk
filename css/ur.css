@@ -3,7 +3,7 @@
 .preloader-container {
     position: relative;
     width: 400px; /* Adjust the width and height as needed */
-    height: 400px;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
