@@ -20,6 +20,9 @@
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:200,300,400,400i,500,600,700%7CMerriweather:300,300i"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,500,700" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;500&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link rel="stylesheet" href="css/ur.css">
 </head>
@@ -27,17 +30,25 @@
 <body class=" ">
 
     <!--  PreLoader Start -->
-
-    <div id="preloader">
+    <div id="preloader" >
         <div class="preloader-container">
-            <img src="img/logo-r.png" alt="Image to Rotate" class="preloader-image">
-            <p>Celebrating 105 Glorious Years of Excellence!</p>
+        
+                <div id="cover">
+                    <div id="coverImg">
+                        <img src="img/preloader/PC img.png" alt="" id="PreIm1">
+                        <a href="https://docs.google.com/forms/d/1SUJk91k15dssobQjoRgIsvAwJL3G8KEX36oLxP7TFNs/edit?usp=drivesdk" target="_blank"><img src="img/preloader/PC button.png" alt="" id="PreImBtn1"></a>
+                        <img src="img/preloader/Mobile img.png" alt="" id="PreIm2">
+                        <a href="https://docs.google.com/forms/d/1SUJk91k15dssobQjoRgIsvAwJL3G8KEX36oLxP7TFNs/edit?usp=drivesdk" target="_blank"><img src="img/preloader/Mobile button.png" alt="" id="PreImBtn2"></a>
+                        
+             
+           
+                </div>
+                <img src="img/closed.png" alt="" id="btnClose">
+            </div>
+           
+
         </div>
     </div>
-
-
-    <span style="color: #ff0000;"></span>
-
     <!--  PreLoader END -->
 
     <a id="start"></a>
@@ -660,17 +671,20 @@
         <i class="stack-interface stack-up-open-big"></i>
     </a>
     <script>
-        // Wait for the page to fully load
-        window.addEventListener('load', function () {
-            var preloader = document.getElementById('preloader');
-
-            setTimeout(function () {
-                preloader.style.opacity = '0';
-                setTimeout(function () {
-                    preloader.style.display = 'none';
-                }, 500);
-            }, 4000);
-        });
+        //preloader close btn and then scroll up
+        var btnClose=document.getElementById("btnClose");
+        var preloader=document.getElementById("preloader");
+        var backsite=document.getElementById("sss");
+        btnClose.onclick=function(){
+            preloader.style.display="none";
+            window.scrollTo(0, 0);
+   
+        }
+        backsite.onclick=function(){
+            preloader.style.display="none";
+            window.scrollTo(0, 0);
+        }
+    </script>
 
 
 
