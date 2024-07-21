@@ -1,3 +1,12 @@
+@font-face {
+  font-family: abaya;
+  src: url(/fonts/FMAbhaya\ x.ttf);
+}
+
+.titleinarticles {
+  font-family: abaya;
+}
+
 .notification {
   background-color: #555;
   color: white;
